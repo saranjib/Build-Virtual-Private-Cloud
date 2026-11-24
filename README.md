@@ -249,6 +249,5 @@ When finished:
 terraform destroy
 ```
 
-## Author
-Saranjib Kuanar
+
 
